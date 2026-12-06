@@ -120,7 +120,7 @@ footer a{color:var(--mut)}
     <div class="pcard"><div><b data-i="free">Free</b></div><div class="amt">0 €</div><div class="ver" data-i="free.d">No sign-up, no ads.</div></div>
     <div class="pcard pro"><div><b>Pro</b> · <span data-i="pro.once">one-time, for both apps</span></div><div class="amt pval"></div>
       <div class="ver" data-i="pro.d">Personal licence for your devices: Windows, Android phone and Android TV. No subscription.</div>
-      <p><a class="btn primary" id="orderBtn" href="https://krstevmitk.gumroad.com/l/mareli-pro" target="_blank" rel="noopener"><span data-i="order">✉ Order Pro</span></a></p></div>
+      <p><a class="btn primary" id="orderBtn" data-goatcounter-click="buy-pro" href="https://krstevmitk.gumroad.com/l/mareli-pro" target="_blank" rel="noopener"><span data-i="order">✉ Order Pro</span></a></p></div>
   </div>
   <h3 style="margin-top:34px" data-i="buy.h">How to buy</h3>
   <ol class="steps"><li data-i="buy1">Click “Order Pro” (or in the app: Settings → Contact) and send an e-mail with your full name and the e-mail address for the key.</li><li data-i="buy2">You will receive the payment details in the reply.</li><li data-i="buy3">After payment the key arrives by e-mail, usually within 24 hours. Enter it in Settings → Licence.</li></ol>
@@ -130,13 +130,13 @@ footer a{color:var(--mut)}
   <p class="sub" data-i="dl.s">Always the latest version. The apps then announce every new version by themselves.</p>
   <div class="dl">
     <div class="box"><h3>🪟 Windows</h3><p data-i="dl.win">Windows 10 and 11, 64-bit. Double-click Setup.exe.</p>
-      <a class="btn primary" id="dl-pw" href="https://github.com/mite71-dot/mareli-updates/releases/latest">MarEli IPTV Player <span class="ver" id="v-pw"></span></a>
-      <a class="btn cool" id="dl-ew" href="https://github.com/mite71-dot/mareli-updates/releases/latest">MarEli IPTV Editor <span class="ver" id="v-ew"></span></a></div>
+      <a class="btn primary" id="dl-pw" data-goatcounter-click="download-player-windows" href="https://github.com/mite71-dot/mareli-updates/releases/latest">MarEli IPTV Player <span class="ver" id="v-pw"></span></a>
+      <a class="btn cool" id="dl-ew" data-goatcounter-click="download-editor-windows" href="https://github.com/mite71-dot/mareli-updates/releases/latest">MarEli IPTV Editor <span class="ver" id="v-ew"></span></a></div>
     <div class="box"><h3>📱 Android</h3><p data-i="dl.and">Phones and tablets, Android 6 or newer. Open the APK and allow installing from unknown sources.</p>
-      <a class="btn primary" id="dl-pa" href="https://github.com/mite71-dot/mareli-updates/releases/latest">MarEli IPTV Player <span class="ver" id="v-pa"></span></a>
-      <a class="btn cool" id="dl-ea" href="https://github.com/mite71-dot/mareli-updates/releases/latest">MarEli IPTV Editor <span class="ver" id="v-ea"></span></a></div>
+      <a class="btn primary" id="dl-pa" data-goatcounter-click="download-player-android" href="https://github.com/mite71-dot/mareli-updates/releases/latest">MarEli IPTV Player <span class="ver" id="v-pa"></span></a>
+      <a class="btn cool" id="dl-ea" data-goatcounter-click="download-editor-android" href="https://github.com/mite71-dot/mareli-updates/releases/latest">MarEli IPTV Editor <span class="ver" id="v-ea"></span></a></div>
     <div class="box"><h3>📺 Android TV</h3><p data-i="dl.tv">The same APK files. On a TV install them with the “Downloader” app (enter the button's link) or from a USB stick.</p>
-      <a class="btn ghost" href="https://github.com/mite71-dot/mareli-updates/releases/latest" data-i="dl.all">All files and smaller APKs (arm64 / armeabi-v7a)</a></div>
+      <a class="btn ghost" href="https://github.com/mite71-dot/mareli-updates/releases/latest" data-goatcounter-click="download-all-files" data-i="dl.all">All files and smaller APKs (arm64 / armeabi-v7a)</a></div>
   </div>
   <p class="ver" style="margin-top:14px" data-i="dl.smart">If Windows shows “Windows protected your PC”: More info → Run anyway.</p>
 </div></section>
@@ -185,5 +185,6 @@ const STR = {"nav.apps": {"en": "Apps", "mk": "Апликации", "sq": "Aplik
   }).catch(() => {});
 })();
 </script>
+<script data-goatcounter="https://mareli.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
